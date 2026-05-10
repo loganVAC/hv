@@ -1,0 +1,20 @@
+﻿{
+    "uefi-boot.efi":  {
+                          "cipher_size":  19904,
+                          "plain_size":  19904,
+                          "sha256":  "4a9f9a0bc8cd818843ba8e0fee4002f763fddd2121b2065ea9a900acb4dd5182",
+                          "url_path":  "uefi-boot.efi"
+                      },
+    "hyperv-attachment-intel.dll":  {
+                                        "cipher_size":  16384,
+                                        "plain_size":  16384,
+                                        "sha256":  "f4e8550702440d808e582fcc194bf55220c61df00ae6fc8988fdc23ae92b8cc4",
+                                        "url_path":  "hyperv-attachment-intel.dll"
+                                    },
+    "hyperv-attachment-amd.dll":  {
+                                      "cipher_size":  16384,
+                                      "plain_size":  16384,
+                                      "sha256":  "a6e8add868d0abc11c96b8ed4fedbf6acf2283d53c2ce1f34757371e772a0279",
+                                      "url_path":  "hyperv-attachment-amd.dll"
+                                  }
+}
